@@ -13,5 +13,6 @@
   },
   "FOUNDING_SPOTS": "no cap yet (site says 'a first group of founding clients')",
   "CALENDARS": "Yes. It reads and books into Google Calendar, Outlook, Jobber and ServiceM8. Other calendars on request.",
-  "DEMO_LINE": "+1 863-343-3594"
+  "PHONE_LINE": "+1 863-343-3594",
+  "_phone_note": "JobsLocked's own line, answered live by the JobsLocked receptionist (not a role-play demo). Copy tells callers they reach our receptionist and can have it book their call."
 }
