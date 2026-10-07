@@ -6,23 +6,23 @@ JobsLocked is an AI receptionist, booking and review service for US contractors 
 
 ## Home — https://jobslocked.com/
 
-# The call you missed was the job you needed.
+# Stop losing the calls you already paid for.
 
-You're on a roof, in a crawlspace, under a sink. Your phone rings. It goes to voicemail. They don't leave one — they call the next name on the list. JobsLocked answers that call, holds the conversation, and books the job into your calendar before you've climbed down.
+You paid for that ring: Google, Angi, the truck wrap, a referral. When you're on a roof or under a sink, JobsLocked answers, asks what you'd ask, and books the job into your calendar before you've climbed down. Month to month. Live in about a week. Tested on your job types before a customer hears it. Call +1 863-343-3594 now and hear it.
 
-Homeowners with a problem call three contractors. The first one to answer gets the job.
+The first one to answer gets the job.
 
 ## It's not a marketing problem. It's a phone problem.
 
 You don't need more calls. You need to stop losing the ones you already paid for.
 
-- **They don't leave voicemails.** Around 8 in 10 callers who hit voicemail hang up and dial the next number. A homeowner with a problem isn't waiting for a callback.
+- **Half your calls never reach a person.** In Invoca's 2026 home-services benchmark, only 52% of callers reached a person. No voicemail left, they ring the next name. (Source: Invoca Home Services Lead Conversion Benchmarks Report, 2026)
 - **Your callback is too late.** By the time you're off the ladder, they've had a quote from someone who picked up. You're now the second opinion, if you're anything.
-- **Every missed call is your ad money, burned.** Google, Angi, Yelp, the truck wrap — you paid for that ring. Voicemail throws the receipt away.
+- **Google can now bill you for the call you missed.** Since October 1, 2026, Google can charge for a missed business-hours Local Services call if the caller stays on the line more than 20 seconds. You pay for the lead, then lose the job. (Source: Google lead-charge policy notice, October 2026)
 
 ## What are missed calls costing you?
 
-Drag the sliders to your own numbers. Most owners have never done this math, and most wish they hadn't waited to. Inputs: calls you miss per week (default 6), your average job value (default $850), missed callers you'd have won (default 40%). Outputs: missed calls per month (calls per week × 4.33), jobs lost per month, and revenue walking out the door per month. At the defaults that is 26 missed calls, 10 lost jobs and $8,833 a month. Verdict: Never Miss a Call is $449 a month — at those numbers it pays for itself with the first job it saves, and the rest are profit. Illustrative; results depend on your call volume and prices. One-time setup not included. CTA: get your real number on a 15-minute call.
+Drag the sliders to your own numbers. Most owners have never done this math, and most wish they hadn't waited to. Inputs: calls you miss per week (default 6), your average job value (default $850), missed callers you'd have won (default 40%). Outputs: missed calls per month (calls per week × 4.33), jobs lost per month, and revenue walking out the door per month. At the defaults that is 26 missed calls, 10 lost jobs and $8,833 a month. Verdict: Never Miss a Call is $449 a month — at those numbers it pays for itself with the first job it saves, and the rest are profit. Illustrative; results depend on your call volume and prices. One-time setup not included. CTA: get your real number on a 15-minute call.. Never Miss a Call is $225 a month for founding clients ($449 standard). At your numbers, one saved job covers it. Illustrative; one-time setup of $798 not included.
 
 ## What happens now when your phone rings
 
@@ -60,7 +60,7 @@ Whatever door a customer comes through, they get an answer in under 60 seconds �
 
 Every plan answers every call, books the job and asks for the review. The higher plans keep working after the first conversation.
 
-### Never Miss a Call — $449/mo
+### Never Miss a Call — $225/mo founding price ($449 standard)
 Every call answered, every enquiry replied to, every job booked. The floor, sold on its own.
 - The full answer-and-book floor (above)
 - Review request after every finished job
@@ -68,7 +68,7 @@ Every call answered, every enquiry replied to, every job booked. The floor, sold
 - 300 receptionist minutes/mo included
 - Setup and script tuned to your jobs
 
-### Book Every Job — $649/mo (most chosen)
+### Book Every Job — $325/mo founding price ($649 standard) (most chosen)
 The receptionist goes further after first contact — chasing, following up, handling existing customers. Everything in the plan before, plus:
 - Website chat answered by the same receptionist
 - Follow-up sequences chase unbooked enquiries for days, not once
@@ -76,7 +76,7 @@ The receptionist goes further after first contact — chasing, following up, han
 - Every enquiry tracked in a pipeline you can see
 - 600 minutes/mo included
 
-### Win the Job, Win the Review — $949/mo + site build
+### Win the Job, Win the Review — $475/mo founding price ($949 standard) + site build
 The whole front of the business handled: reviews answered, a site that books, and a monthly number you can read. Everything in the plan before, plus:
 - Replies to every Google review for you, in your voice
 - Reputation watch: rating drops and unanswered reviews flagged to you
@@ -84,7 +84,11 @@ The whole front of the business handled: reviews answered, a site that books, an
 - Monthly report: calls, bookings, reviews, revenue answered
 - 1,000 minutes/mo included
 
-One-time setup on every plan. Minutes beyond the allowance billed per minute — you'll see it before it happens. Cancel any month.
+One-time setup of $798 on every plan. Minutes beyond the allowance billed per minute, and you'll see it before it happens. Cancel any month.
+
+## We're new. So we make it easy to say yes. (Founding client offer)
+
+We're taking [[FOUNDING_SPOTS]] founding clients. You get: hear it before you pay (call the live line first); a free missed-call audit (send last week's missed-call list and we'll show what the receptionist would have done with each one); half price, locked in ($225, $325 or $475 a month instead of $449, $649 or $949, for as long as you stay on your plan); a 30-day booked-job guarantee (if it doesn't book at least one job you'd have missed in your first 30 days, we refund your $798 setup fee and your first month); month to month, leave any time.
 
 ## What it won't do
 
@@ -110,15 +114,21 @@ It won't pretend to be you. It won't quote a price you didn't give it. It won't 
 
 **Am I locked into a contract?** Month to month. The setup fee covers the build; the plan covers the running. Leave whenever it stops paying for itself.
 
+**What does it cost to start?** A one-time setup of $798, then a monthly plan. Standard plans are $449, $649 or $949 a month. Founding clients pay half: $225, $325 or $475 a month, locked in while they stay on their plan.
+
+**What if it doesn't work for us?** Founding clients get a 30-day booked-job guarantee: if it doesn't book at least one job you'd have missed, we refund your setup fee and first month. Everyone is month to month, so you can leave any month.
+
+**Does it work with my calendar?** [[CALENDARS]]
+
 ## Stop losing the calls you already paid for.
 
-Fifteen minutes. Bring last week's missed-call list if you dare — we'll show you exactly what the receptionist would have done with every one of them. Book at https://jobslocked.com/book/ — slots mornings and lunchtimes, Eastern.
+Fifteen minutes. Bring last week's missed-call list and we'll show you what the receptionist would have done with every one. No pitch deck. You'll hear it take a call. Book at https://jobslocked.com/book/ — slots mornings and lunchtimes, Eastern.
 
 ---
 
 ## Plan 1: Never Miss a Call — https://jobslocked.com/plans/never-miss-a-call/
 
-$449/mo · 300 minutes included · Setup about a week.
+$225/mo founding price ($449 standard) · 300 minutes included · Setup about a week.
 
 Every call answered on the second ring. Every enquiry replied to inside a minute. Every job booked into your calendar. This is the floor — and on its own, it's the plan most contractors are actually missing.
 
@@ -150,7 +160,7 @@ Every call answered on the second ring. Every enquiry replied to inside a minute
 
 ## Plan 2: Book Every Job — https://jobslocked.com/plans/book-every-job/
 
-$649/mo · 600 minutes included · Setup about a week. Most chosen plan.
+$325/mo founding price ($649 standard) · 600 minutes included · Setup about a week. Most chosen plan.
 
 Answering the call is where most contractors lose. Following up is where the rest do. This plan keeps the receptionist working after the first conversation — chasing the ones who didn't book, handling the customers you already have, and showing you every enquiry in one place.
 
@@ -177,7 +187,7 @@ Answering the call is where most contractors lose. Following up is where the res
 
 ## Plan 3: Win the Job, Win the Review — https://jobslocked.com/plans/win-the-job-win-the-review/
 
-$949/mo + one-time site build · 1,000 minutes included · Setup about a week plus the site build.
+$475/mo founding price ($949 standard) + one-time site build · 1,000 minutes included · Setup about a week plus the site build.
 
 Every plan asks for the review. This one does everything after it: replies in your voice, watches your rating, puts a site in front of the next homeowner that books them on the spot, and hands you one monthly number for what the phone earned.
 
@@ -210,7 +220,7 @@ You spent money so the phone would ring — Google, Angi, Yelp, the truck wrap. 
 
 ## What are missed calls costing you?
 
-Drag the sliders to your own numbers. Most owners have never done this math, and most wish they hadn't waited to. Inputs: calls you miss per week (default 6), your average job value (default $850), missed callers you'd have won (default 40%). Outputs: missed calls per month (calls per week × 4.33), jobs lost per month, and revenue walking out the door per month. At the defaults that is 26 missed calls, 10 lost jobs and $8,833 a month. Verdict: Never Miss a Call is $449 a month — at those numbers it pays for itself with the first job it saves, and the rest are profit. Illustrative; results depend on your call volume and prices. One-time setup not included. CTA: get your real number on a 15-minute call.
+Drag the sliders to your own numbers. Most owners have never done this math, and most wish they hadn't waited to. Inputs: calls you miss per week (default 6), your average job value (default $850), missed callers you'd have won (default 40%). Outputs: missed calls per month (calls per week × 4.33), jobs lost per month, and revenue walking out the door per month. At the defaults that is 26 missed calls, 10 lost jobs and $8,833 a month. Verdict: Never Miss a Call is $449 a month — at those numbers it pays for itself with the first job it saves, and the rest are profit. Illustrative; results depend on your call volume and prices. One-time setup not included. CTA: get your real number on a 15-minute call.. Never Miss a Call is $225 a month for founding clients ($449 standard). At your numbers, one saved job covers it. Illustrative; one-time setup of $798 not included.
 
 ## When it happens
 
@@ -234,7 +244,15 @@ What each step shows: answered on the second ring in your business name; it asks
 
 ## Stop losing the calls you already paid for.
 
-Fifteen minutes. Bring last week's missed-call list if you dare — we'll show you exactly what the receptionist would have done with every one of them. Book at https://jobslocked.com/book/ — slots mornings and lunchtimes, Eastern.
+Fifteen minutes. Bring last week's missed-call list and we'll show you what the receptionist would have done with every one. No pitch deck. You'll hear it take a call. Book at https://jobslocked.com/book/ — slots mornings and lunchtimes, Eastern.
+
+---
+
+## Mold remediation and testing — https://jobslocked.com/mold/
+
+# Stop losing the mold calls you already paid for.
+
+Someone found black growth behind the wall. They want it looked at now. JobsLocked answers your call 24/7, asks what you'd ask, and books the assessment into your calendar while you're in a crawlspace. For mold remediation contractors, mold inspectors and testers, water damage and restoration firms, and indoor air quality consultants. Mold remediation averages $2,369 nationally and a mold test about $689 (Angi, 2026). Water-damage Local Services leads average about $154 each (99 Calls, September 2026). Mold calculator defaults: 4 missed calls a week, $1,500 average job, 30% won. What happens when a mold call comes in: it answers in your business name; asks where they found it, how long, any recent leak, any closing or insurance deadline, testing or removal; reads your live calendar and books a real slot with a confirmation text to the caller and a summary text to you; texts back early hang-ups inside a minute and calls back web forms inside 60 seconds. It won't diagnose mold, give health advice, call anything "toxic", quote a price you didn't give it or promise a time your calendar doesn't have. Same three plans, same founding client offer, same 30-day booked-job guarantee as the home page. Sources: Invoca Home Services Lead Conversion Benchmarks Report 2026; 99 Calls Water Damage Restoration LSA Cost Per Lead, September 2026; Google lead-charge policy notice reported October 2026; Angi mold remediation and mold inspection cost guides, 2026. Figures are national averages and illustrative.
 
 ---
 

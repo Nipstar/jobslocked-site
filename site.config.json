@@ -1,0 +1,9 @@
+{
+  "_comment": "Single source of truth for prices and offer constants. The site has no build step, so the HTML carries the numbers; scripts/check.py fails if any page disagrees with this file or still contains a [[PLACEHOLDER]].",
+  "SETUP_FEE": 798,
+  "STANDARD_MONTHLY": { "never-miss-a-call": 449, "book-every-job": 649, "win-the-job-win-the-review": 949 },
+  "FOUNDING_MONTHLY": { "never-miss-a-call": 225, "book-every-job": 325, "win-the-job-win-the-review": 475 },
+  "FOUNDING_SPOTS": null,
+  "CALENDARS": null,
+  "DEMO_LINE": "+1 863-343-3594"
+}

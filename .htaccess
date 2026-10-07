@@ -43,4 +43,7 @@ Redirect 301 /call /book/
 RedirectMatch 404 ^/reference(/|$)
 RedirectMatch 404 ^/qa(/|$)
 RedirectMatch 404 ^/README\.md$
+RedirectMatch 404 ^/scripts(/|$)
+RedirectMatch 404 ^/site\.config\.json$
+RedirectMatch 404 ^/CLAUDE\.md$
 RedirectMatch 404 ^/\.git

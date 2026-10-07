@@ -30,7 +30,8 @@ jobslocked-marketing-plan.md  UK-era positioning/funnel doc. Pricing in it (£XX
 ## Editing rules
 
 - **Copy lives in the HTML.** No content file, no components. Header, footer and the 6-item FAQ are duplicated on every content page (index, 3 plans, cost, privacy, terms) — change one, change all. Grep a phrase to find every copy.
-- **Prices** appear in: plan page hero + glance + JSON-LD; home pricing cards + home JSON-LD offers; `llms.txt` / `llms-full.txt`; the calculator section's `data-price` / `data-plan` on home, each plan page and `/cost/`. Update all of them together.
+- **Prices** appear in: plan page hero + glance + JSON-LD; home and `/mold/` pricing cards + home JSON-LD offers; `llms.txt` / `llms-full.txt`; the calculator section's `data-price` (founding) / `data-standard` / `data-plan` on home, `/mold/`, each plan page and `/cost/`; the founding-offer block and FAQ on home and `/mold/`; `/terms/`. **`site.config.json` is the reference set of numbers** (setup fee, standard and founding monthly prices, founding spots, calendar line). Run `python3 scripts/check.py` before pushing: it fails on any `[[PLACEHOLDER]]` left in a page, any displayed price not in the config, and any FAQ JSON-LD that differs from the visible FAQ.
+- `/mold/` is the one trade-specific landing page (cold-email destination). It is the deliberate exception to the trade-agnostic rule below; keep the rest of the site generic.
 - When `assets/site.css` or `assets/site.js` changes, bump the `?v=N` on their `<link>`/`<script>` tags in **all** pages (cached 30 days).
 - When a page changes, bump its JSON-LD `dateModified` and its `<lastmod>` in `sitemap.xml`.
 - FAQ text in the JSON-LD `FAQPage` must stay verbatim-identical to the visible `<details>` text.

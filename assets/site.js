@@ -11,6 +11,12 @@
   if (planSlug) track('plan_view', { plan: planSlug });
   if (/^\/book\/?$/.test(location.pathname)) track('booking_page_view');
 
+  // keep utm_* on every /book/ link so the booking page sees the campaign
+  var utm = location.search.slice(1).split('&').filter(function (p) { return /^utm_/.test(p); }).join('&');
+  if (utm) document.querySelectorAll('a[href^="/book/"]').forEach(function (a) {
+    a.href = '/book/' + (a.getAttribute('href').indexOf('?') > -1 ? '&' : '?') + utm;
+  });
+
   // call_click
   document.addEventListener('click', function (e) {
     var t = e.target.closest('a[href^="tel:"]');
@@ -54,7 +60,7 @@
       '<div class="head"><button type="button" class="close" aria-label="Close">×</button></div>' +
       '<div class="body"></div>';
     var iframe = document.createElement('iframe');
-    iframe.src = EMBED_SRC;
+    iframe.src = EMBED_SRC + (utm ? '?' + utm : '');
     iframe.id = EMBED_ID;
     iframe.setAttribute('allow', 'payment');
     iframe.setAttribute('scrolling', 'no');
@@ -95,12 +101,12 @@
   });
 })();
 
-// ---- missed-call cost calculator (one per page; price + plan name come from the section) ----
+// ---- missed-call cost calculator (one per page; founding price, standard price + plan name come from the section) ----
 (function () {
   'use strict';
   var sec = document.querySelector('.calc');
   if (!sec) return;
-  var price = +sec.dataset.price, plan = sec.dataset.plan;
+  var price = +sec.dataset.price, standard = +sec.dataset.standard, plan = sec.dataset.plan;
   var miss = sec.querySelector('#c-miss'), job = sec.querySelector('#c-job'), win = sec.querySelector('#c-win');
   var fmt = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
   var tracked = false;
@@ -113,14 +119,19 @@
     sec.querySelector('.v-calls').textContent = Math.round(perMonth);
     sec.querySelector('.v-jobs').textContent = n;
     sec.querySelector('.v-lost').textContent = fmt(lost) + '/mo';
-    var v = sec.querySelector('.verdict');
-    if (lost <= price) {
-      v.textContent = plan + ' is ' + fmt(price) + ' a month. At these numbers it’s marginal — but one decent install or repair a month changes the picture entirely.';
-    } else {
-      v.innerHTML = plan + ' is ' + fmt(price) + ' a month. At your numbers, <strong>it pays for itself with the first job it saves</strong>' +
-        (n > 1 ? ', and the other ' + (n - 1) + (n - 1 === 1 ? ' is' : ' are') + ' profit.' : '.');
-    }
+    var lead = plan + ' is ' + fmt(price) + ' a month for founding clients (' + fmt(standard) + ' standard). ';
+    sec.querySelector('.verdict').textContent = lead + (j >= price
+      ? 'At your numbers, one saved job covers it.'
+      : 'At these numbers it’s marginal, but one decent job a month changes the picture.');
   }
+  // preset buttons (e.g. job-type averages) set the job slider
+  sec.querySelectorAll('.seg button[data-job]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      job.value = b.dataset.job;
+      sec.querySelectorAll('.seg button').forEach(function (o) { o.setAttribute('aria-pressed', o === b); });
+      calc();
+    });
+  });
   [miss, job, win].forEach(function (r) {
     r.addEventListener('input', function () {
       calc();
