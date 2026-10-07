@@ -1,9 +1,17 @@
 {
   "_comment": "Single source of truth for prices and offer constants. The site has no build step, so the HTML carries the numbers; scripts/check.py fails if any page disagrees with this file or still contains a [[PLACEHOLDER]].",
   "SETUP_FEE": 798,
-  "STANDARD_MONTHLY": { "never-miss-a-call": 449, "book-every-job": 649, "win-the-job-win-the-review": 949 },
-  "FOUNDING_MONTHLY": { "never-miss-a-call": 225, "book-every-job": 325, "win-the-job-win-the-review": 475 },
-  "FOUNDING_SPOTS": null,
-  "CALENDARS": null,
+  "STANDARD_MONTHLY": {
+    "never-miss-a-call": 449,
+    "book-every-job": 649,
+    "win-the-job-win-the-review": 949
+  },
+  "FOUNDING_MONTHLY": {
+    "never-miss-a-call": 225,
+    "book-every-job": 325,
+    "win-the-job-win-the-review": 475
+  },
+  "FOUNDING_SPOTS": "no cap yet (site says 'a first group of founding clients')",
+  "CALENDARS": "Yes. It reads and books into Google Calendar, Outlook, Jobber and ServiceM8. Other calendars on request.",
   "DEMO_LINE": "+1 863-343-3594"
 }
