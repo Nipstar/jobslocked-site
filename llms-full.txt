@@ -51,7 +51,6 @@ It answers every call, books the job and asks for the review.
 - AI receptionist answers every call in your business name
 - Books jobs straight into your calendar
 - Review request after every finished job, direct Google link
-- One number, one calendar
 - 300 receptionist minutes/mo included
 - Setup and script tuned to your jobs
 
@@ -59,7 +58,7 @@ One-time setup of $798. Founding setup price, limited time: $399. <!-- TODO foun
 
 ## We're new. So we make it easy to say yes. (Founding client offer)
 
-We're taking a first group of founding clients. You get: hear it before you pay (call the live line first); a free missed-call audit (send last week's missed-call list and we'll show what the receptionist would have done with each one); founding setup price, limited time ($399 one-time instead of $798) <!-- TODO founding end date -->; a 30-day booked-job guarantee (if it doesn't book at least one job you'd have missed in your first 30 days, we refund your $798 setup fee and your first month); month to month, leave any time.
+We're taking a first group of founding clients. You get: hear it before you pay (call the live line first); a free missed-call audit (send last week's missed-call list and we'll show what the receptionist would have done with each one); founding setup price, limited time ($399 one-time instead of $798) <!-- TODO founding end date -->; a 30-day booked-job guarantee (if it doesn't book at least one job you'd have missed in your first 30 days, we refund your setup fee and your first month); month to month, leave any time.
 
 ## What it won't do
 

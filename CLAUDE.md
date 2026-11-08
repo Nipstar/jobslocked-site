@@ -23,7 +23,7 @@ robots.txt sitemap.xml llms.txt llms-full.txt
 .htaccess                     404, redirects, security headers, caching, llms.txt mime
 reference/                    original mockups, JV concept mockups, og.html template (404'd from the web)
 logo/ logo.png og-default.png
-jobslocked-marketing-plan.md  UK-era positioning/funnel doc. Pricing in it (£XXX) is superseded by the $ prices in the HTML.
+jobslocked-marketing-plan.md  UK-era positioning/funnel doc, 404'd from the web. Tiers and pricing in it are superseded by the single plan in the HTML.
 ```
 
 ## Editing rules
