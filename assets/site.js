@@ -1,4 +1,4 @@
-/* JobsLocked — booking modal + analytics. No dependencies. */
+/* JobsLocked - booking modal + analytics. No dependencies. */
 (function () {
   'use strict';
 
@@ -7,8 +7,6 @@
   }
 
   // page-view events
-  var planSlug = (location.pathname.match(/^\/plans\/([^/]+)/) || [])[1];
-  if (planSlug) track('plan_view', { plan: planSlug });
   if (/^\/book\/?$/.test(location.pathname)) track('booking_page_view');
 
   // keep utm_* on every /book/ link so the booking page sees the campaign
@@ -30,7 +28,7 @@
     });
   });
 
-  // chat widget — deferred to first interaction (or 3.5s) to keep it off the mobile critical path
+  // chat widget - deferred to first interaction (or 3.5s) to keep it off the mobile critical path
   var CHAT_WIDGET_ID = '6a95a728875dbbff936e1cf6';
   var chatLoaded = false;
   function loadChatWidget() {
@@ -46,7 +44,7 @@
   ['scroll', 'pointerdown', 'keydown', 'touchstart'].forEach(function (ev) { addEventListener(ev, loadChatWidget, { passive: true }); });
   setTimeout(loadChatWidget, 3500);
 
-  // booking modal — lazy CRM embed, loaded on first open only
+  // booking modal - lazy CRM embed, loaded on first open only
   var EMBED_SRC = 'https://crm.antekautomation.com/widget/booking/F0NVJAUm537h7ZbOERjf';
   var EMBED_ID = 'F0NVJAUm537h7ZbOERjf_1788173445410';
   var SCRIPT_SRC = 'https://crm.antekautomation.com/js/form_embed.js';
@@ -101,12 +99,12 @@
   });
 })();
 
-// ---- missed-call cost calculator (one per page; founding price, standard price + plan name come from the section) ----
+// ---- missed-call cost calculator (one per page; price + plan name come from the section) ----
 (function () {
   'use strict';
   var sec = document.querySelector('.calc');
   if (!sec) return;
-  var price = +sec.dataset.price, standard = +sec.dataset.standard, plan = sec.dataset.plan;
+  var price = +sec.dataset.price, plan = sec.dataset.plan;
   var miss = sec.querySelector('#c-miss'), job = sec.querySelector('#c-job'), win = sec.querySelector('#c-win');
   var fmt = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
   var tracked = false;
@@ -119,7 +117,7 @@
     sec.querySelector('.v-calls').textContent = Math.round(perMonth);
     sec.querySelector('.v-jobs').textContent = n;
     sec.querySelector('.v-lost').textContent = fmt(lost) + '/mo';
-    var lead = plan + ' is ' + fmt(price) + ' a month for founding clients (' + fmt(standard) + ' standard). ';
+    var lead = plan + ' is ' + fmt(price) + ' a month. ';
     sec.querySelector('.verdict').textContent = lead + (j >= price
       ? 'At your numbers, one saved job covers it.'
       : 'At these numbers it’s marginal, but one decent job a month changes the picture.');

@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 cfg = json.loads((ROOT / "site.config.json").read_text())
-prices = {cfg["SETUP_FEE"], *cfg["STANDARD_MONTHLY"].values(), *cfg["FOUNDING_MONTHLY"].values()}
+prices = {cfg["SETUP_FEE"], cfg["FOUNDING_SETUP_FEE"], cfg["MONTHLY"]}
 pages = sorted(p for p in ROOT.rglob("*.html") if ".git" not in p.parts and "reference" not in p.parts)
 texts = [ROOT / "llms.txt", ROOT / "llms-full.txt", ROOT / "sitemap.xml"]
 fails = []
@@ -21,9 +21,9 @@ for f in pages + texts:
     rel = f.relative_to(ROOT)
     for m in re.finditer(r"\[\[[A-Z_]+\]\]", s):
         fails.append(f"{rel}: placeholder {m.group()}")
-    for m in re.finditer(r'\$(\d{3,}(?:,\d{3})?)(?:/mo|\s+a\s+month|\s+standard|\s+setup| one-time)|data-price="(\d+)"|data-standard="(\d+)"|"price":"(\d+)"', s):
+    for m in re.finditer(r'\$(\d{3,}(?:,\d{3})?)(?:(?:<small>)?/mo|\s+a\s+month|\s+standard|\s+setup| one-time| instead| founding|\.\s)|data-price="(\d+)"|data-standard="(\d+)"|"price":"(\d+)"', s):
         n = int((m.group(1) or m.group(2) or m.group(3) or m.group(4)).replace(",", ""))
-        if n not in prices and n != 0:  # "0" is the unpriced site-build Offer on plan 3
+        if n not in prices:
             fails.append(f"{rel}: price ${n} not in site.config.json")
 
 for f in pages:

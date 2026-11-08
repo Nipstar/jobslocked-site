@@ -1,25 +1,21 @@
 # JobsLocked
 
-> JobsLocked is an AI receptionist, booking and review service for US contractors and home-service businesses. It answers every phone call 24/7 in the business's name, books jobs straight into the contractor's live calendar, texts back missed calls within 60 seconds, replies to SMS/WhatsApp/web-form enquiries, hands real emergencies to the owner live, and asks every finished job for a Google review.
+> JobsLocked is an AI receptionist, booking and review service for US contractors and home-service businesses. It answers every phone call 24/7 in the business's name, books jobs straight into the contractor's live calendar, and asks every finished job for a Google review.
 
-JobsLocked is a product of Antek Automation (UK-founded, serving US contractors). Standard plans are $449, $649 or $949 a month; founding clients pay half ($225, $325 or $475 a month, locked in while they stay on their plan) and get a 30-day booked-job guarantee. One-time setup fee of $798. Month to month. Contact: hello@jobslocked.com or +1 863-343-3594 — the phone line is answered by the AI receptionist itself, 24/7, so callers hear the product working.
-
-Every plan includes the same floor: AI receptionist answering every call 24/7, live calendar booking with confirmation texts, missed-call text-back inside 60 seconds, instant SMS and WhatsApp replies, web-form leads called back within 60 seconds, a text summary of every conversation to the owner, live emergency handoff, and a review request with a direct Google link after every finished job.
+JobsLocked is a product of Antek Automation (UK-founded, serving US contractors). One plan: $449 a month with 300 receptionist minutes included. One-time setup of $798. Founding setup price, limited time: $399. <!-- TODO founding end date --> Founding clients get a 30-day booked-job guarantee. Month to month. Contact: hello@jobslocked.com or +1 863-343-3594. The phone line is answered by the AI receptionist itself, 24/7, so callers hear the product working.
 
 ## Pages
 
-- [Home](https://jobslocked.com/): The problem (missed calls are lost jobs), a missed-call cost calculator, how the receptionist works, a four-minute demo call, what every plan includes, the three plans, what JobsLocked does not sell (no pay-per-click, no long reports, no lock-ins), and FAQ
+- [Home](https://jobslocked.com/): The problem (missed calls are lost jobs), a missed-call cost calculator, how the receptionist works, a four-minute demo call, the plan, what JobsLocked does not sell (no pay-per-click, no long reports, no lock-ins), and FAQ
 - [Mold remediation and testing](https://jobslocked.com/mold/): The same receptionist for mold remediation contractors, mold inspectors and testers, restoration firms and indoor air quality consultants, with a mold-call example, a mold cost calculator and the founding client offer
-- [Cost calculator](https://jobslocked.com/cost/): Missed-call cost calculator — calls missed per week × average job value × share you'd have won = revenue lost per month, with a demo of the receptionist taking an evening call
-- [Book a 15-minute call](https://jobslocked.com/book/): Booking calendar — pick a slot; bring last week's missed-call list and hear what the receptionist would have done with it
+- [Cost calculator](https://jobslocked.com/cost/): Missed-call cost calculator: calls missed per week × average job value × share you'd have won = revenue lost per month, with a demo of the receptionist taking an evening call
+- [Book a 15-minute call](https://jobslocked.com/book/): Booking calendar. Pick a slot; bring last week's missed-call list and hear what the receptionist would have done with it
 - [Privacy Policy](https://jobslocked.com/privacy/): How JobsLocked handles your information
 - [Terms of Service](https://jobslocked.com/terms/): Terms governing use of the service
 
-## Plans
+## Plan
 
-- [Never Miss a Call](https://jobslocked.com/plans/never-miss-a-call/): $225/month founding price ($449 standard), 300 receptionist minutes included. The full answer-and-book floor sold on its own — every call answered, every enquiry replied to, every job booked
-- [Book Every Job](https://jobslocked.com/plans/book-every-job/): $325/month founding price ($649 standard), 600 minutes included. Adds website chat, follow-up sequences that chase unbooked enquiries for days, existing-customer handling, and a pipeline view of every enquiry. Most chosen plan
-- [Win the Job, Win the Review](https://jobslocked.com/plans/win-the-job-win-the-review/): $475/month founding price ($949 standard) plus a one-time website build, 1,000 minutes included. Adds replies to every Google review in the owner's voice, reputation watch, a website built around the booking flow, and a monthly report
+- [JobsLocked](https://jobslocked.com/#plans): $449 a month, 300 receptionist minutes included. Answers every call in the business's name, books jobs into the calendar, and asks every finished job for the review
 
 ## Optional
 

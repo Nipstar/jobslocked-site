@@ -1,10 +1,10 @@
-# JobsLocked — full site text
+# JobsLocked: full site text
 
-JobsLocked is an AI receptionist, booking and review service for US contractors and home-service businesses. A product of Antek Automation — UK-founded, serving US contractors. Contact: hello@jobslocked.com. Tagline: "Jobs locked in. While you're on the tools."
+JobsLocked is an AI receptionist, booking and review service for US contractors and home-service businesses. A product of Antek Automation, UK-founded, serving US contractors. Contact: hello@jobslocked.com. Tagline: "Jobs locked in. While you're on the tools."
 
 ---
 
-## Home — https://jobslocked.com/
+## Home: https://jobslocked.com/
 
 # Stop losing the calls you already paid for.
 
@@ -22,77 +22,48 @@ You don't need more calls. You need to stop losing the ones you already paid for
 
 ## What are missed calls costing you?
 
-Drag the sliders to your own numbers. Most owners have never done this math, and most wish they hadn't waited to. Inputs: calls you miss per week (default 6), your average job value (default $850), missed callers you'd have won (default 40%). Outputs: missed calls per month (calls per week × 4.33), jobs lost per month, and revenue walking out the door per month. At the defaults that is 26 missed calls, 10 lost jobs and $8,833 a month. Verdict: Never Miss a Call is $449 a month — at those numbers it pays for itself with the first job it saves, and the rest are profit. Illustrative; results depend on your call volume and prices. One-time setup not included. CTA: get your real number on a 15-minute call.. Never Miss a Call is $225 a month for founding clients ($449 standard). At your numbers, one saved job covers it. Illustrative; one-time setup of $798 not included.
+Drag the sliders to your own numbers. Most owners have never done this math, and most wish they hadn't waited to. Inputs: calls you miss per week (default 6), your average job value (default $850), missed callers you'd have won (default 40%). Outputs: missed calls per month (calls per week × 4.33), jobs lost per month, and revenue walking out the door per month. At the defaults that is 26 missed calls, 10 lost jobs and $8,833 a month. Verdict: JobsLocked is $449 a month. At your numbers, one saved job covers it. Illustrative; results depend on your call volume and prices. One-time setup of $798 not included. CTA: get your real number on a 15-minute call.
 
 ## What happens now when your phone rings
 
 1. **It answers.** Second ring, every time. Your business name, a calm voice, and the first question: "What's going on at the house?"
-2. **It holds the conversation.** Address, what's wrong, how long it's been going on, urgent or can it wait. The questions you'd ask — without you asking them.
-3. **It books the job.** Reads your live calendar, offers real slots, locks one in. Confirmation text to them. Summary text to you.
-4. **It follows up.** Hung up early? Text-back inside a minute. Sent a form at 11 PM? Callback inside 60 seconds. Texted or WhatsApped? Answered.
+2. **It holds the conversation.** Address, what's wrong, how long it's been going on, urgent or can it wait. The questions you'd ask, without you asking them.
+3. **It books the job.** Reads your live calendar, offers real slots, locks one in.
+4. **It asks for the review.** Job finished? Every customer gets the same direct Google review link.
 
 ## Four minutes. Nobody had to climb down.
 
-A real evening call, handled the way your best office manager would handle it — if you had one, and she worked at 7:42 PM. Example transcript for a fictional contractor, Ridgeline Home Services:
+A real evening call, handled the way your best office manager would handle it, if you had one, and she worked at 7:42 PM. Example transcript for a fictional contractor, Ridgeline Home Services:
 
-- 7:42 PM — Incoming call, answered on the second ring. Receptionist: "Ridgeline Home Services, how can I help? Mike's on a job — I can get you booked. What's going on at the house?"
-- 7:43 PM — Caller: "There's water coming through the ceiling downstairs. It's getting worse. Need someone this week." Receptionist: "That's worth getting to quickly. What's the address? I'll check when Mike can get out to you."
-- 7:44 PM — Caller gives the address.
-- 7:45 PM — Receptionist: "He's in your area Thursday. I can book you 8:30 AM or 3:00 PM — which works?" Caller: "8:30, please."
-- Booked into Mike's calendar: Thursday 8:30 AM, water through ceiling. Confirmation text to the caller, summary text to Mike. Mike found out at 8:20, with dessert.
+- 7:42 PM: Incoming call, answered on the second ring. Receptionist: "Ridgeline Home Services, how can I help? Mike's on a job. I can get you booked. What's going on at the house?"
+- 7:43 PM: Caller: "There's water coming through the ceiling downstairs. It's getting worse. Need someone this week." Receptionist: "That's worth getting to quickly. What's the address? I'll check when Mike can get out to you."
+- 7:44 PM: Caller gives the address.
+- 7:45 PM: Receptionist: "He's in your area Thursday. I can book you 8:30 AM or 3:00 PM: which works?" Caller: "8:30, please."
+- Booked into Mike's calendar: Thursday 8:30 AM, water through ceiling. Mike found out at 8:20, with dessert.
 
-What each step shows: answered on the second ring in your business name; it asks what you'd ask and takes the details you'd take; it reads your live calendar and offers real slots; the job lands in your calendar, confirmed to the caller and texted to you.
+What each step shows: answered on the second ring in your business name; it asks what you'd ask and takes the details you'd take; it reads your live calendar and offers real slots; the job lands in your calendar, confirmed to the caller.
 
-## Every plan starts here. No exceptions.
+## One plan. One receptionist. One price.
 
-Whatever door a customer comes through, they get an answer in under 60 seconds — day, night, weekend. And every finished job gets asked for the review.
+It answers every call, books the job and asks for the review.
 
-- AI receptionist answers every call, 24/7
-- Books the job straight into your calendar
-- Missed-call text-back if a caller hangs up early
-- Replies to SMS and WhatsApp enquiries instantly
-- Calls back web-form leads within 60 seconds
-- Texts you a summary of every conversation
-- Hands real emergencies to you live
-- Review request texted after every finished job — direct Google link
-
-## Three plans. One receptionist. It just goes further.
-
-Every plan answers every call, books the job and asks for the review. The higher plans keep working after the first conversation.
-
-### Never Miss a Call — $225/mo founding price ($449 standard)
-Every call answered, every enquiry replied to, every job booked. The floor, sold on its own.
-- The full answer-and-book floor (above)
-- Review request after every finished job
+### JobsLocked: $449/mo
+- AI receptionist answers every call in your business name
+- Books jobs straight into your calendar
+- Review request after every finished job, direct Google link
 - One number, one calendar
 - 300 receptionist minutes/mo included
 - Setup and script tuned to your jobs
 
-### Book Every Job — $325/mo founding price ($649 standard) (most chosen)
-The receptionist goes further after first contact — chasing, following up, handling existing customers. Everything in the plan before, plus:
-- Website chat answered by the same receptionist
-- Follow-up sequences chase unbooked enquiries for days, not once
-- Existing-customer handling: job status, reschedules, invoice questions
-- Every enquiry tracked in a pipeline you can see
-- 600 minutes/mo included
-
-### Win the Job, Win the Review — $475/mo founding price ($949 standard) + site build
-The whole front of the business handled: reviews answered, a site that books, and a monthly number you can read. Everything in the plan before, plus:
-- Replies to every Google review for you, in your voice
-- Reputation watch: rating drops and unanswered reviews flagged to you
-- A website with the booking flow built in
-- Monthly report: calls, bookings, reviews, revenue answered
-- 1,000 minutes/mo included
-
-One-time setup of $798 on every plan. Minutes beyond the allowance billed per minute, and you'll see it before it happens. Cancel any month.
+One-time setup of $798. Founding setup price, limited time: $399. <!-- TODO founding end date --> Minutes beyond the allowance billed per minute, and you'll see it before it happens. Cancel any month.
 
 ## We're new. So we make it easy to say yes. (Founding client offer)
 
-We're taking a first group of founding clients. You get: hear it before you pay (call the live line first); a free missed-call audit (send last week's missed-call list and we'll show what the receptionist would have done with each one); half price, locked in ($225, $325 or $475 a month instead of $449, $649 or $949, for as long as you stay on your plan); a 30-day booked-job guarantee (if it doesn't book at least one job you'd have missed in your first 30 days, we refund your $798 setup fee and your first month); month to month, leave any time.
+We're taking a first group of founding clients. You get: hear it before you pay (call the live line first); a free missed-call audit (send last week's missed-call list and we'll show what the receptionist would have done with each one); founding setup price, limited time ($399 one-time instead of $798) <!-- TODO founding end date -->; a 30-day booked-job guarantee (if it doesn't book at least one job you'd have missed in your first 30 days, we refund your $798 setup fee and your first month); month to month, leave any time.
 
 ## What it won't do
 
-It won't pretend to be you. It won't quote a price you didn't give it. It won't promise a time your calendar doesn't have. And it won't replace the people you've already got — it catches what they can't, when they can't.
+It won't pretend to be you. It won't quote a price you didn't give it. It won't promise a time your calendar doesn't have. And it won't replace the people you've already got. It catches what they can't, when they can't.
 
 ## What we don't sell you
 
@@ -102,7 +73,7 @@ It won't pretend to be you. It won't quote a price you didn't give it. It won't 
 
 ## Straight answers (FAQ)
 
-**Will customers know it's not a person?** If they ask, it tells them. Most don't ask — they've got a problem in the house and they want someone booked. It sounds calm, gets the address, the problem, and a time, and stops there.
+**Will customers know it's not a person?** If they ask, it tells them. Most don't ask. They've got a problem in the house and they want someone booked. It sounds calm, gets the address, the problem, and a time, and stops there.
 
 **What happens on a real emergency?** It asks two questions, then rings you live. If you don't pick up, it books the earliest slot and tells the caller exactly when you'll be there.
 
@@ -114,7 +85,7 @@ It won't pretend to be you. It won't quote a price you didn't give it. It won't 
 
 **Am I locked into a contract?** Month to month. The setup fee covers the build; the plan covers the running. Leave whenever it stops paying for itself.
 
-**What does it cost to start?** A one-time setup of $798, then a monthly plan. Standard plans are $449, $649 or $949 a month. Founding clients pay half: $225, $325 or $475 a month, locked in while they stay on their plan.
+**What does it cost to start?** A one-time setup of $798, then $449 a month. Founding setup price, limited time: $399 instead of $798. One plan, 300 minutes included. <!-- TODO founding end date -->
 
 **What if it doesn't work for us?** Founding clients get a 30-day booked-job guarantee: if it doesn't book at least one job you'd have missed, we refund your setup fee and first month. Everyone is month to month, so you can leave any month.
 
@@ -122,140 +93,54 @@ It won't pretend to be you. It won't quote a price you didn't give it. It won't 
 
 ## Stop losing the calls you already paid for.
 
-Fifteen minutes. Bring last week's missed-call list and we'll show you what the receptionist would have done with every one. No pitch deck. You'll hear it take a call. Book at https://jobslocked.com/book/ — slots mornings and lunchtimes, Eastern.
+Fifteen minutes. Bring last week's missed-call list and we'll show you what the receptionist would have done with every one. No pitch deck. You'll hear it take a call. Book at https://jobslocked.com/book/. Slots mornings and lunchtimes, Eastern.
 
 ---
 
-## Plan 1: Never Miss a Call — https://jobslocked.com/plans/never-miss-a-call/
-
-$225/mo founding price ($449 standard) · 300 minutes included · Setup about a week.
-
-Every call answered on the second ring. Every enquiry replied to inside a minute. Every job booked into your calendar. This is the floor — and on its own, it's the plan most contractors are actually missing.
-
-**Who this is for:** You run the crew and the phone. Calls go to voicemail when you're on a job, and you know some of them never call back. You don't want a receptionist on payroll and you don't want a call center reading a script. You want the phone handled the way you'd handle it, without you.
-
-**A Tuesday with it running:**
-- 7:52 AM — Homeowner calls from the school run. Answered, questions asked, booked for 1 PM. You get the text while you're loading the truck.
-- 10:20 AM — Caller hangs up after two rings. Text-back sent in 40 seconds: 'Sorry we missed you — what's going on at the house?' They reply. It books them.
-- 12:05 PM — Web form comes in. Called back inside 60 seconds. Referral on the line, booked.
-- 3:10 PM — Morning job marked done. Customer gets a text with a direct link to your Google review page. Five stars by 3:40.
-- 6:40 PM — Your phone shows four bookings, one new review and zero voicemails. You never picked up once.
-
-**What are missed calls costing you?** Same missed-call cost calculator as the home page (calls missed per week × 4.33 × share you'd have won × average job value). The verdict on this page compares the result to Never Miss a Call at $449 a month.
-
-**What you get:**
-- AI receptionist answering every call, 24/7, in your business name
-- Live calendar booking with confirmation text to the caller
-- Missed-call text-back within 60 seconds
-- SMS and WhatsApp enquiries answered instantly
-- Web-form leads called back within 60 seconds
-- Text summary to you after every conversation
-- Emergency handoff — it rings you live
-- Review request texted after every finished job, direct Google link, no gating
-- 300 receptionist minutes a month included
-- Setup call, script built around your real job types, test calls before go-live
-- Month to month, one-time setup fee
-
----
-
-## Plan 2: Book Every Job — https://jobslocked.com/plans/book-every-job/
-
-$325/mo founding price ($649 standard) · 600 minutes included · Setup about a week. Most chosen plan.
-
-Answering the call is where most contractors lose. Following up is where the rest do. This plan keeps the receptionist working after the first conversation — chasing the ones who didn't book, handling the customers you already have, and showing you every enquiry in one place.
-
-**Who this is for:** You've got a website, some ad spend, and a phone that's already busy. Enquiries come in from four directions and some fall through the gaps — the form that got a reply but not a booking, the customer who wanted to reschedule and never got an answer, the quote that went quiet. You want one receptionist across all of it.
-
-**A Tuesday with it running:**
-- 8:15 AM — Website chat opens. Same receptionist, same questions, booked for Thursday. No form, no waiting.
-- 9:40 AM — Existing customer calls about the invoice from last week. Answered, sorted, no interruption to your morning.
-- 11:00 AM — Monday's caller who said 'let me think about it' gets a text: 'Still want that looked at? We've got Wednesday open.' Booked.
-- 3:30 PM — You open the pipeline. Nine enquiries this week, six booked, two chasing, one closed-lost. You know exactly where the money is.
-
-**What are missed calls costing you?** Same missed-call cost calculator as the home page (calls missed per week × 4.33 × share you'd have won × average job value). The verdict on this page compares the result to Book Every Job at $649 a month.
-
-**What you get:**
-- Everything in Never Miss a Call
-- Website chat answered by the same receptionist
-- Follow-up sequences: unbooked enquiries chased for days, by text, until they book or say no
-- Existing-customer handling: job status, reschedules, invoice questions
-- Every enquiry — call, text, chat, form — tracked in a pipeline you can open on your phone
-- 600 receptionist minutes a month included
-- Month to month, one-time setup fee
-
----
-
-## Plan 3: Win the Job, Win the Review — https://jobslocked.com/plans/win-the-job-win-the-review/
-
-$475/mo founding price ($949 standard) + one-time site build · 1,000 minutes included · Setup about a week plus the site build.
-
-Every plan asks for the review. This one does everything after it: replies in your voice, watches your rating, puts a site in front of the next homeowner that books them on the spot, and hands you one monthly number for what the phone earned.
-
-**Who this is for:** You're good at the work and it shows in the jobs, not in your Google profile. Competitors with worse work and more reviews are winning the click. The reviews are coming in now and sitting unanswered. Your site was built by a nephew, or a template, and doesn't book anything. You want the whole front end of the business handled so the phone keeps ringing and you keep answering — without doing any of it.
-
-**A Tuesday with it running:**
-- 8:00 AM — Call answered, booked. Same as every day.
-- 2:41 PM — Yesterday's customer left five stars. A reply in your voice is up by 3 PM — thanks them by name, mentions the job, invites the neighbor.
-- 4:20 PM — A 3-star lands from a job two crews ago. You get a text with the review and a suggested reply before it sits there overnight.
-- Next Tuesday — A homeowner finds you on Google, sees 47 reviews instead of 9, hits 'Book a visit' on your site, and picks a slot. You find out by text.
-
-**What are missed calls costing you?** Same missed-call cost calculator as the home page (calls missed per week × 4.33 × share you'd have won × average job value). The verdict on this page compares the result to Win the Job, Win the Review at $949 a month.
-
-**What you get:**
-- Everything in Book Every Job
-- Replies to every Google review, in your voice, within a day
-- Reputation watch: new reviews, rating changes and unanswered ones flagged to you by text
-- A website built around the booking flow — fast, mobile-first, yours to keep
-- Monthly report: calls answered, jobs booked, reviews earned, revenue that would've gone to voicemail
-- 1,000 receptionist minutes a month included
-- Month to month, one-time setup plus site build
-
----
-
-## Cost calculator — https://jobslocked.com/cost/
+## Cost calculator: https://jobslocked.com/cost/
 
 # Every missed call is a job you paid to lose.
 
-You spent money so the phone would ring — Google, Angi, Yelp, the truck wrap. Then it rings when you physically can't answer it. Put your numbers in and see what that's costing.
+You spent money so the phone would ring: Google, Angi, Yelp, the truck wrap. Then it rings when you physically can't answer it. Put your numbers in and see what that's costing.
 
 ## What are missed calls costing you?
 
-Drag the sliders to your own numbers. Most owners have never done this math, and most wish they hadn't waited to. Inputs: calls you miss per week (default 6), your average job value (default $850), missed callers you'd have won (default 40%). Outputs: missed calls per month (calls per week × 4.33), jobs lost per month, and revenue walking out the door per month. At the defaults that is 26 missed calls, 10 lost jobs and $8,833 a month. Verdict: Never Miss a Call is $449 a month — at those numbers it pays for itself with the first job it saves, and the rest are profit. Illustrative; results depend on your call volume and prices. One-time setup not included. CTA: get your real number on a 15-minute call.. Never Miss a Call is $225 a month for founding clients ($449 standard). At your numbers, one saved job covers it. Illustrative; one-time setup of $798 not included.
+Drag the sliders to your own numbers. Most owners have never done this math, and most wish they hadn't waited to. Inputs: calls you miss per week (default 6), your average job value (default $850), missed callers you'd have won (default 40%). Outputs: missed calls per month (calls per week × 4.33), jobs lost per month, and revenue walking out the door per month. At the defaults that is 26 missed calls, 10 lost jobs and $8,833 a month. Verdict: JobsLocked is $449 a month. At your numbers, one saved job covers it. Illustrative; results depend on your call volume and prices. One-time setup of $798 not included. CTA: get your real number on a 15-minute call.
 
 ## When it happens
 
-- 10:40 AM, Tuesday — You're in a crawlspace. Both hands busy, phone buzzing in your pocket. Three rings, then silence. That was a full-system replacement call.
-- 2:15 PM, Thursday — You're on a job site with no signal. By the time you're back in the truck the missed-call badge says 3. None of them left a voicemail.
-- 7:30 PM, Friday — You're at dinner. You promised the family no phones at the table. Fair enough. But the homeowner with no heat isn't waiting until Monday.
+- 10:40 AM, Tuesday: You're in a crawlspace. Both hands busy, phone buzzing in your pocket. Three rings, then silence. That was a full-system replacement call.
+- 2:15 PM, Thursday: You're on a job site with no signal. By the time you're back in the truck the missed-call badge says 3. None of them left a voicemail.
+- 7:30 PM, Friday: You're at dinner. You promised the family no phones at the table. Fair enough. But the homeowner with no heat isn't waiting until Monday.
 
 They don't leave a voicemail. They call the next name on Google.
 
 ## Four minutes. Nobody had to climb down.
 
-A real evening call, handled the way your best office manager would handle it — if you had one, and she worked at 7:42 PM. Example transcript for a fictional contractor, Ridgeline Home Services:
+A real evening call, handled the way your best office manager would handle it, if you had one, and she worked at 7:42 PM. Example transcript for a fictional contractor, Ridgeline Home Services:
 
-- 7:42 PM — Incoming call, answered on the second ring. Receptionist: "Ridgeline Home Services, how can I help? Mike's on a job — I can get you booked. What's going on at the house?"
-- 7:43 PM — Caller: "There's water coming through the ceiling downstairs. It's getting worse. Need someone this week." Receptionist: "That's worth getting to quickly. What's the address? I'll check when Mike can get out to you."
-- 7:44 PM — Caller gives the address.
-- 7:45 PM — Receptionist: "He's in your area Thursday. I can book you 8:30 AM or 3:00 PM — which works?" Caller: "8:30, please."
-- Booked into Mike's calendar: Thursday 8:30 AM, water through ceiling. Confirmation text to the caller, summary text to Mike. Mike found out at 8:20, with dessert.
+- 7:42 PM: Incoming call, answered on the second ring. Receptionist: "Ridgeline Home Services, how can I help? Mike's on a job. I can get you booked. What's going on at the house?"
+- 7:43 PM: Caller: "There's water coming through the ceiling downstairs. It's getting worse. Need someone this week." Receptionist: "That's worth getting to quickly. What's the address? I'll check when Mike can get out to you."
+- 7:44 PM: Caller gives the address.
+- 7:45 PM: Receptionist: "He's in your area Thursday. I can book you 8:30 AM or 3:00 PM: which works?" Caller: "8:30, please."
+- Booked into Mike's calendar: Thursday 8:30 AM, water through ceiling. Mike found out at 8:20, with dessert.
 
-What each step shows: answered on the second ring in your business name; it asks what you'd ask and takes the details you'd take; it reads your live calendar and offers real slots; the job lands in your calendar, confirmed to the caller and texted to you.
+What each step shows: answered on the second ring in your business name; it asks what you'd ask and takes the details you'd take; it reads your live calendar and offers real slots; the job lands in your calendar, confirmed to the caller.
 
 ## Stop losing the calls you already paid for.
 
-Fifteen minutes. Bring last week's missed-call list and we'll show you what the receptionist would have done with every one. No pitch deck. You'll hear it take a call. Book at https://jobslocked.com/book/ — slots mornings and lunchtimes, Eastern.
+Fifteen minutes. Bring last week's missed-call list and we'll show you what the receptionist would have done with every one. No pitch deck. You'll hear it take a call. Book at https://jobslocked.com/book/. Slots mornings and lunchtimes, Eastern.
 
 ---
 
-## Mold remediation and testing — https://jobslocked.com/mold/
+## Mold remediation and testing: https://jobslocked.com/mold/
 
 # Stop losing the mold calls you already paid for.
 
-Someone found black growth behind the wall. They want it looked at now. JobsLocked answers your call 24/7, asks what you'd ask, and books the assessment into your calendar while you're in a crawlspace. For mold remediation contractors, mold inspectors and testers, water damage and restoration firms, and indoor air quality consultants. Mold remediation averages $2,369 nationally and a mold test about $689 (Angi, 2026). Water-damage Local Services leads average about $154 each (99 Calls, September 2026). Mold calculator defaults: 4 missed calls a week, $1,500 average job, 30% won. What happens when a mold call comes in: it answers in your business name; asks where they found it, how long, any recent leak, any closing or insurance deadline, testing or removal; reads your live calendar and books a real slot with a confirmation text to the caller and a summary text to you; texts back early hang-ups inside a minute and calls back web forms inside 60 seconds. It won't diagnose mold, give health advice, call anything "toxic", quote a price you didn't give it or promise a time your calendar doesn't have. Same three plans, same founding client offer, same 30-day booked-job guarantee as the home page. Sources: Invoca Home Services Lead Conversion Benchmarks Report 2026; 99 Calls Water Damage Restoration LSA Cost Per Lead, September 2026; Google lead-charge policy notice reported October 2026; Angi mold remediation and mold inspection cost guides, 2026. Figures are national averages and illustrative.
+Someone found black growth behind the wall. They want it looked at now. JobsLocked answers your call 24/7, asks what you'd ask, and books the assessment into your calendar while you're in a crawlspace. For mold remediation contractors, mold inspectors and testers, water damage and restoration firms, and indoor air quality consultants. Mold remediation averages $2,369 nationally and a mold test about $689 (Angi, 2026). Water-damage Local Services leads average about $154 each (99 Calls, September 2026). Mold calculator defaults: 4 missed calls a week, $1,500 average job, 30% won. What happens when a mold call comes in: it answers in your business name; asks where they found it, how long, any recent leak, any closing or insurance deadline, testing or removal; reads your live calendar and books a real slot; asks every finished job for the review. It won't diagnose mold, give health advice, call anything "toxic", quote a price you didn't give it or promise a time your calendar doesn't have. Same plan, same founding setup price, limited time <!-- TODO founding end date -->, same 30-day booked-job guarantee as the home page. Sources: Invoca Home Services Lead Conversion Benchmarks Report 2026; 99 Calls Water Damage Restoration LSA Cost Per Lead, September 2026; Google lead-charge policy notice reported October 2026; Angi mold remediation and mold inspection cost guides, 2026. Figures are national averages and illustrative.
 
 ---
 
-## Book a call — https://jobslocked.com/book/
+## Book a call: https://jobslocked.com/book/
 
-Book a 15-minute call. Pick a slot. Bring last week's missed-call list if you dare — we'll show you exactly what the receptionist would have done with every one of them. Slots mornings and lunchtimes, Eastern. No pitch deck. You'll hear the receptionist take a call.
+Book a 15-minute call. Pick a slot. Bring last week's missed-call list if you dare. We'll show you exactly what the receptionist would have done with every one of them. Slots mornings and lunchtimes, Eastern. No pitch deck. You'll hear the receptionist take a call.

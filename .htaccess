@@ -1,4 +1,4 @@
-# jobslocked.com — Apache config (Plesk default nginx-proxy-to-Apache setup).
+# jobslocked.com - Apache config (Plesk default nginx-proxy-to-Apache setup).
 # If Plesk hosting is set to "serve static files directly by nginx", mirror the
 # headers below in Plesk > Apache & nginx Settings > Additional nginx directives.
 
@@ -38,6 +38,9 @@ ErrorDocument 404 /404.html
 
 # --- short links used in outreach ---
 Redirect 301 /call /book/
+
+# --- old plan pages, retired for the single plan ---
+RedirectMatch 301 ^/plans(/.*)?$ /#plans
 
 # --- keep repo housekeeping files off the web ---
 RedirectMatch 404 ^/reference(/|$)
