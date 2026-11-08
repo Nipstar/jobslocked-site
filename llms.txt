@@ -1,8 +1,8 @@
 # JobsLocked
 
-> JobsLocked is an AI receptionist, booking and review service for US contractors and home-service businesses. It answers every phone call 24/7 in the business's name, books jobs straight into the contractor's live calendar, and asks every finished job for a Google review.
+> JobsLocked is an AI receptionist, booking and review service for US contractors and home-service businesses. It answers every phone call 24/7 in the business's name, answers website chat, books jobs straight into the contractor's live calendar, and asks every finished job for a Google review.
 
-JobsLocked is a product of Antek Automation (UK-founded, serving US contractors). One plan: $449 a month with 500 receptionist minutes included. One-time setup of $798. Founding setup price, limited time: $399. <!-- TODO founding end date --> Founding clients get a 30-day booked-job guarantee. Month to month. Contact: hello@jobslocked.com or +1 863-343-3594. The phone line is answered by the AI receptionist itself, 24/7, so callers hear the product working.
+JobsLocked is a product of Antek Automation (UK-founded, serving US contractors). One plan: $449 a month with website chat and 500 receptionist minutes included, shared across calls and chat. Texting is available on request at additional setup cost. One-time setup of $798. Founding setup price, limited time: $399. <!-- TODO founding end date --> Founding clients get a 30-day booked-job guarantee. Month to month. Contact: hello@jobslocked.com or +1 863-343-3594. The phone line is answered by the AI receptionist itself, 24/7, so callers hear the product working.
 
 ## Pages
 
@@ -15,7 +15,7 @@ JobsLocked is a product of Antek Automation (UK-founded, serving US contractors)
 
 ## Plan
 
-- [JobsLocked](https://jobslocked.com/#plans): $449 a month, 500 receptionist minutes included. Answers every call in the business's name, books jobs into the calendar, and asks every finished job for the review
+- [JobsLocked](https://jobslocked.com/#plans): $449 a month, 500 receptionist minutes included across calls and website chat. Answers every call in the business's name, answers website chat, books jobs into the calendar, and asks every finished job for the review
 
 ## Optional
 

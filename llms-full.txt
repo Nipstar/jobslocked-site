@@ -45,16 +45,17 @@ What each step shows: answered on the second ring in your business name; it asks
 
 ## One plan. One receptionist. One price.
 
-It answers every call, books the job and asks for the review.
+It answers every call and website chat, books the job and asks for the review.
 
 ### JobsLocked: $449/mo
 - AI receptionist answers every call in your business name
+- Website chat answered by the same receptionist
 - Books jobs straight into your calendar
 - Review request after every finished job, direct Google link
-- 500 receptionist minutes/mo included
+- 500 receptionist minutes/mo included, calls and chat combined
 - Setup and script tuned to your jobs
 
-One-time setup of $798. Founding setup price, limited time: $399. <!-- TODO founding end date --> Minutes beyond the allowance billed per minute, and you'll see it before it happens. Cancel any month.
+One-time setup of $798. Founding setup price, limited time: $399. <!-- TODO founding end date --> Minutes beyond the allowance billed per minute, and you'll see it before it happens. Cancel any month. Texting is available on request at additional setup cost.
 
 ## We're new. So we make it easy to say yes. (Founding client offer)
 
@@ -84,7 +85,7 @@ It won't pretend to be you. It won't quote a price you didn't give it. It won't 
 
 **Am I locked into a contract?** Month to month. The setup fee covers the build; the plan covers the running. Leave whenever it stops paying for itself.
 
-**What does it cost to start?** A one-time setup of $798, then $449 a month. Founding setup price, limited time: $399 instead of $798. One plan, 500 minutes included. <!-- TODO founding end date -->
+**What does it cost to start?** A one-time setup of $798, then $449 a month. Founding setup price, limited time: $399 instead of $798. One plan, 500 minutes included across calls and website chat. Texting is available on request at additional setup cost. <!-- TODO founding end date -->
 
 **What if it doesn't work for us?** Founding clients get a 30-day booked-job guarantee: if it doesn't book at least one job you'd have missed, we refund your setup fee and first month. Everyone is month to month, so you can leave any month.
 
