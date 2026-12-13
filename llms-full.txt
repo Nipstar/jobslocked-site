@@ -1,6 +1,6 @@
 # JobsLocked: full site text
 
-JobsLocked is an AI receptionist, booking and review service for US contractors and home-service businesses. A product of Antek Automation, UK-founded, serving US contractors. Contact: hello@jobslocked.com. Tagline: "Jobs locked in. While you're on the tools."
+JobsLocked is an AI receptionist, booking and review service for US contractors and home-service businesses. Built and run by Antek Automation (https://www.antekautomation.com), an AI automation agency founded by Andy Norman and based in Andover, UK. Contact: hello@jobslocked.com. Tagline: "Jobs locked in. While you're on the tools."
 
 ---
 
@@ -144,3 +144,9 @@ Someone found black growth behind the wall. They want it looked at now. JobsLock
 ## Book a call: https://jobslocked.com/book/
 
 Book a 15-minute call. Pick a slot. Bring last week's missed-call list if you dare. We'll show you exactly what the receptionist would have done with every one of them. Slots mornings and lunchtimes, Eastern. No pitch deck. You'll hear the receptionist take a call.
+
+---
+
+## About - https://jobslocked.com/about/
+
+JobsLocked is built and run by Antek Automation, an AI automation agency founded by Andy Norman and based in Andover, UK.
